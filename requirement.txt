@@ -1,0 +1,8 @@
+cat > requirements.txt <<'EOF'
+pandas
+geopandas
+matplotlib
+shapely
+openpyxl
+tqdm
+EOF

@@ -1,0 +1,13 @@
+﻿item,value
+III_receiver_count,519.0
+drone_reachable_count,265.0
+drone_unreachable_count,254.0
+drone_reachable_ratio_count,0.5105973025048169
+III_population_weight,631373.4816672206
+drone_reachable_population,344351.5965010822
+drone_unreachable_population,287021.8851661384
+drone_reachable_ratio_population,0.5454007912904083
+avg_distance_km_reachable,8.30514899093995
+max_distance_km_reachable,11.959598154520469
+avg_sortie_min_reachable,25.932357578255885
+max_sortie_min_reachable,34.703035570849124

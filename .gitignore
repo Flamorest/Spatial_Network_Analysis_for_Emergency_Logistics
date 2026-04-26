@@ -1,0 +1,46 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ArcGIS temporary files
+*.lock
+*.tmp
+*.bak
+*.xml
+*.aux.xml
+*.ovr
+
+# ArcGIS geodatabase heavy/cache files
+*.gdb/
+*.mdb
+
+# Raster / large GIS data
+*.tif
+*.tiff
+*.img
+*.bil
+*.asc
+
+# Large media
+*.mp4
+*.avi
+*.mov
+
+# Windows / Mac
+Thumbs.db
+.DS_Store
+
+# Optional: Office temp files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+EOF

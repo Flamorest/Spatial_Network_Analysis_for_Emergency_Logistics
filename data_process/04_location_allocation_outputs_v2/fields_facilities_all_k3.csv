@@ -1,0 +1,17 @@
+field_name
+OBJECTID
+Shape
+Name
+FacilityType
+Weight
+Capacity
+DemandCount
+DemandWeight
+SourceID
+SourceOID
+PosAlong
+SideOfEdge
+CurbApproach
+Status
+Total_Minutes
+TotalWeighted_Minutes
